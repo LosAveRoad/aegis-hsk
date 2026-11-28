@@ -3,6 +3,12 @@
 ## Project Name
 **AegisHSK — Non-Custodial Risk-Guarded AI Trading Vault for HSKSwap V3**
 
+## Submission Links & Deliverables
+- **Live Interactive Demo:** https://losaveroad.github.io/aegis-hsk/
+- **Public GitHub Repository:** https://github.com/LosAveRoad/aegis-hsk
+- **Demo Video (1080p, 2m00s):** Ready for YouTube upload (`aegis-hsk-demo-1080p.mp4`)
+- **Verified Deployment Script (HashKey Testnet `133` & Mainnet `177`):** `contracts/script/DeployHSK.s.sol` (dry-run verified against `https://testnet.hsk.xyz` and `https://mainnet.hsk.xyz`)
+
 ## One-Liner
 Non-custodial Solidity trading vault + live HSKSwap V3 `QuoterV2` & `SwapRouter02.multicall` execution engine + conversational natural-language risk governance with an automated on-chain drawdown circuit breaker on HashKey Chain (`eip155:177`).
 

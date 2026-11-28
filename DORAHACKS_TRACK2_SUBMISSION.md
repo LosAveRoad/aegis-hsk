@@ -3,6 +3,12 @@
 ## Project Name
 **AegisHSK — x402 v2 + HSP 8-Tool Agentic Payment Settlement with Local Signing Firewall**
 
+## Submission Links & Deliverables
+- **Live Interactive Demo:** https://losaveroad.github.io/aegis-hsk/
+- **Public GitHub Repository:** https://github.com/LosAveRoad/aegis-hsk
+- **Demo Video (1080p, 2m00s):** Ready for YouTube upload (`aegis-hsk-demo-1080p.mp4`)
+- **Verified Deployment Script (HashKey Testnet `133` & Mainnet `177`):** `contracts/script/DeployHSK.s.sol` (dry-run verified against `https://testnet.hsk.xyz` and `https://mainnet.hsk.xyz`)
+
 ## One-Liner
 End-to-end A2A HTTP 402 (`x402 v2`) payment settlement pipeline supporting both `EIP-3009` and canonical `Uniswap Permit2`, full 8-tool HSP Agentic Payment MCP integration, a fail-closed **Local Signing Firewall**, and an on-chain EIP-712 `AegisSettlementLedger` on HashKey Chain (`eip155:177`).
 
