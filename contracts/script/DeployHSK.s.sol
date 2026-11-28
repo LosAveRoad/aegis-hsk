@@ -64,9 +64,9 @@ contract DeployHSK is Script {
             300   // maxDrawdownBps = 3.00%
         );
 
-        // Configure allowlisted tokens if caller is owner
+        // Configure allowlisted tokens if caller is owner and token contract is deployed on this network
         if (owner == deployer) {
-            if (whsk != address(0)) {
+            if (whsk != address(0) && whsk.code.length > 0) {
                 vault.configureToken(
                     whsk,
                     true,
@@ -76,7 +76,7 @@ contract DeployHSK is Script {
                     80_000          // $0.08 reference USD price (6 dec)
                 );
             }
-            if (usdt != address(0)) {
+            if (usdt != address(0) && usdt.code.length > 0) {
                 vault.configureToken(
                     usdt,
                     true,
@@ -86,7 +86,7 @@ contract DeployHSK is Script {
                     1_000_000       // $1.00 reference USD price (6 dec)
                 );
             }
-            if (usdce != address(0)) {
+            if (usdce != address(0) && usdce.code.length > 0) {
                 vault.configureToken(
                     usdce,
                     true,
