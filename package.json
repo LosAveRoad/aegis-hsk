@@ -1,0 +1,16 @@
+{
+  "name": "aegis-hsk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AegisHSK — Dual-Track Autonomous Risk-Guarded Trading Vault & x402 v2 / HSP A2A Settlement System on HashKey Chain",
+  "scripts": {
+    "test:contracts": "cd contracts && forge test -vv",
+    "test:fork": "cd contracts && forge test --match-contract HSKMainnetForkTest --fork-url https://mainnet.hsk.xyz -vv",
+    "test:engine": "cd agent-engine && npm test",
+    "build:engine": "cd agent-engine && npm run build",
+    "build:web": "cd web && npm run build",
+    "dev:web": "cd web && npm run dev",
+    "dev:engine": "cd agent-engine && npm start",
+    "verify:all": "npm run test:contracts && npm run build:engine && npm run test:engine && npm run build:web"
+  }
+}

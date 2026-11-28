@@ -1,0 +1,24 @@
+{
+  "name": "@aegis-hsk/agent-engine",
+  "version": "1.0.0",
+  "description": "AegisHSK Autonomous Risk-Guarded Trading Engine, x402 v2 EIP-3009/Permit2 Signer, Local Signing Firewall & HSP 8-Tool MCP Client",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "tsx src/server.ts",
+    "demo:cli": "tsx src/demoCli.ts"
+  },
+  "dependencies": {
+    "viem": "^2.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}

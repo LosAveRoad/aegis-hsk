@@ -1,0 +1,12 @@
+node_modules/
+dist/
+web/dist/
+agent-engine/dist/
+.env
+.env.local
+.env.*.local
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+.DS_Store
+*.log
