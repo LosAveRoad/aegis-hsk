@@ -1,8 +1,11 @@
 # AegisHSK — Non-Custodial AI Trading Guardrails & x402 v2 / HSP A2A Settlement on HashKey Chain
 
 > **Dual-Track Submission — HSK Chain Horizon Hackathon · Seoul (DoraHacks)**
+> - **Live Interactive Demo:** https://losaveroad.github.io/aegis-hsk/ · **GitHub Repo:** https://github.com/LosAveRoad/aegis-hsk
 > - **Track 1 (AI Agent Trading):** Non-custodial `AegisTradingVault` + HSKSwap V3 `SwapRouter02.multicall` + live `QuoterV2` + Conversational Risk Controller + Automated Drawdown Circuit Breaker
 > - **Track 2 (Agent Payments & A2A Settlement):** Full `x402 v2` HTTP 402 protocol (`EIP-3009` + canonical `Uniswap Permit2`), **HSP 8-Tool Agentic Payment MCP Client**, **Local Signing Firewall**, and on-chain `AegisSettlementLedger`
+
+![AegisHSK Live Terminal](docs/aegis-hsk-terminal.png)
 
 ---
 
